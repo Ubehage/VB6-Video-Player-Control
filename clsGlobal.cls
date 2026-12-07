@@ -41,7 +41,7 @@ Public Type MCI_STATUS_PARMS
   dwCallback As Long
   dwReturn As Long
   dwItem As Long
-  dwTrack As Integer
+  dwTrack As Long
 End Type
 
 Public Type MCI_SEEK_PARMS
